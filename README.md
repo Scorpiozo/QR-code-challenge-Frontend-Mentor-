@@ -24,7 +24,7 @@ This is a solution to the [QR code component challenge on Frontend Mentor](https
 
 ### Links
 
-- Solution URL: Add your Frontend Mentor solution URL here.
+- REPO: https://github.com/Scorpiozo/QR-code-challenge-Frontend-Mentor-
 - Live Site URL: [QR-code-challenge](https://scorpiozo.github.io/QR-code-challenge-Frontend-Mentor-/)
 
 ## My process
