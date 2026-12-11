@@ -20,7 +20,7 @@ This is a solution to the [QR code component challenge on Frontend Mentor](https
 
 ### Screenshot
 
-![](./screenshot.jpg)
+![Screenshot of completed challenge](image.png)
 
 ### Links
 
@@ -80,7 +80,7 @@ I want to continue improving my CSS skills, especially in the following areas:
 
 ## Author
 
-- Frontend Mentor - Add your Frontend Mentor profile URL here.
+- Frontend Mentor - Scorpiozo
 
 ## Acknowledgments
 
